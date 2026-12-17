@@ -1,0 +1,26 @@
+[package]
+name = "leancode"
+version = "0.3.0"
+edition = "2021"
+description = "LeanCode - terse agent voice and recoverable tool-output trimming for OpenCode"
+license = "MIT"
+rust-version = "1.80"
+
+[[bin]]
+name = "leancode"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4.5", features = ["derive"] }
+libc = "0.2"
+regex = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true

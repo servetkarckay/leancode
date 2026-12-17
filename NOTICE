@@ -1,0 +1,9 @@
+LeanCode
+
+An independent Rust implementation of the ideas in JuliusBrussee/caveman
+(https://github.com/JuliusBrussee/caveman): terse agent voice modes and
+recoverable tool-output compression for OpenCode. No source code from that
+project was copied; the implementation is written from scratch.
+
+Third-party Rust crates keep their own licenses; see Cargo.lock and the
+crate metadata in the offline registry.
